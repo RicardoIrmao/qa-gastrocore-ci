@@ -1,0 +1,24 @@
+
+{
+  "name": "qa-gastrocore-ci",
+  "version": "1.0.0",
+  "description": "Testes E2E com Playwright e GitHub Actions para o GastroCore Lab",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "qa",
+    "e2e",
+    "github-actions"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
